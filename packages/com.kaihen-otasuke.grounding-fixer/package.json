@@ -1,0 +1,25 @@
+{
+  "name": "com.kaihen-otasuke.grounding-fixer",
+  "displayName": "Avatar Grounding Fixer (Free)",
+  "version": "1.1.2",
+  "unity": "2022.3",
+  "description": "Finds why a VRChat avatar floats, sinks into the floor or has the wrong eye height, and explains how to fix each cause. Free edition: diagnosis only.",
+  "author": {
+    "name": "Kaihen Otasuke",
+    "url": "https://github.com/kurodan47-crypto/kaihen-vpm"
+  },
+  "license": "LicenseRef-Kaihen-Otasuke-Free",
+  "licensesUrl": "https://github.com/kurodan47-crypto/kaihen-vpm/blob/main/LICENSE.md",
+  "documentationUrl": "https://github.com/kurodan47-crypto/kaihen-vpm#readme",
+  "keywords": [
+    "vrchat",
+    "avatar",
+    "floating",
+    "grounding",
+    "view position"
+  ],
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.5.0"
+  },
+  "url": "https://github.com/kurodan47-crypto/kaihen-vpm/releases/download/grounding-fixer-1.1.2/com.kaihen-otasuke.grounding-fixer-1.1.2.zip"
+}

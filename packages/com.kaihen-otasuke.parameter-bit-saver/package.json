@@ -1,0 +1,25 @@
+{
+  "name": "com.kaihen-otasuke.parameter-bit-saver",
+  "displayName": "Parameter Bit Saver (Free)",
+  "version": "1.0.2",
+  "unity": "2022.3",
+  "description": "Shows which synced parameters use your VRChat avatar's 256-bit budget, and marks unused, duplicate and empty ones. Free edition: analysis only.",
+  "author": {
+    "name": "Kaihen Otasuke",
+    "url": "https://github.com/kurodan47-crypto/kaihen-vpm"
+  },
+  "license": "LicenseRef-Kaihen-Otasuke-Free",
+  "licensesUrl": "https://github.com/kurodan47-crypto/kaihen-vpm/blob/main/LICENSE.md",
+  "documentationUrl": "https://github.com/kurodan47-crypto/kaihen-vpm#readme",
+  "keywords": [
+    "vrchat",
+    "avatar",
+    "expression parameters",
+    "256 bits",
+    "synced parameters"
+  ],
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.5.0"
+  },
+  "url": "https://github.com/kurodan47-crypto/kaihen-vpm/releases/download/parameter-bit-saver-1.0.2/com.kaihen-otasuke.parameter-bit-saver-1.0.2.zip"
+}

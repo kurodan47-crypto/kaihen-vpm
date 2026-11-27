@@ -1,0 +1,68 @@
+{
+  "name": "Kaihen Otasuke Tools",
+  "id": "com.kaihen-otasuke.vpm",
+  "url": "https://kurodan47-crypto.github.io/kaihen-vpm/index.json",
+  "author": "Kaihen Otasuke",
+  "packages": {
+    "com.kaihen-otasuke.grounding-fixer": {
+      "versions": {
+        "1.1.2": {
+          "name": "com.kaihen-otasuke.grounding-fixer",
+          "displayName": "Avatar Grounding Fixer (Free)",
+          "version": "1.1.2",
+          "unity": "2022.3",
+          "description": "Finds why a VRChat avatar floats, sinks into the floor or has the wrong eye height, and explains how to fix each cause. Free edition: diagnosis only.",
+          "author": {
+            "name": "Kaihen Otasuke",
+            "url": "https://github.com/kurodan47-crypto/kaihen-vpm"
+          },
+          "license": "LicenseRef-Kaihen-Otasuke-Free",
+          "licensesUrl": "https://github.com/kurodan47-crypto/kaihen-vpm/blob/main/LICENSE.md",
+          "documentationUrl": "https://github.com/kurodan47-crypto/kaihen-vpm#readme",
+          "keywords": [
+            "vrchat",
+            "avatar",
+            "floating",
+            "grounding",
+            "view position"
+          ],
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.5.0"
+          },
+          "url": "https://github.com/kurodan47-crypto/kaihen-vpm/releases/download/grounding-fixer-1.1.2/com.kaihen-otasuke.grounding-fixer-1.1.2.zip",
+          "zipSHA256": "6f98683b564af46bff79ef36d2d44a64e984ff6b8dfad996cc1b7221c677aca0"
+        }
+      }
+    },
+    "com.kaihen-otasuke.parameter-bit-saver": {
+      "versions": {
+        "1.0.2": {
+          "name": "com.kaihen-otasuke.parameter-bit-saver",
+          "displayName": "Parameter Bit Saver (Free)",
+          "version": "1.0.2",
+          "unity": "2022.3",
+          "description": "Shows which synced parameters use your VRChat avatar's 256-bit budget, and marks unused, duplicate and empty ones. Free edition: analysis only.",
+          "author": {
+            "name": "Kaihen Otasuke",
+            "url": "https://github.com/kurodan47-crypto/kaihen-vpm"
+          },
+          "license": "LicenseRef-Kaihen-Otasuke-Free",
+          "licensesUrl": "https://github.com/kurodan47-crypto/kaihen-vpm/blob/main/LICENSE.md",
+          "documentationUrl": "https://github.com/kurodan47-crypto/kaihen-vpm#readme",
+          "keywords": [
+            "vrchat",
+            "avatar",
+            "expression parameters",
+            "256 bits",
+            "synced parameters"
+          ],
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.5.0"
+          },
+          "url": "https://github.com/kurodan47-crypto/kaihen-vpm/releases/download/parameter-bit-saver-1.0.2/com.kaihen-otasuke.parameter-bit-saver-1.0.2.zip",
+          "zipSHA256": "215b2a320e50cedada8595e0fc95ffdc3d0e8672efa7421975c0bc207ff2843d"
+        }
+      }
+    }
+  }
+}
